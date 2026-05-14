@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="de" class="scroll-smooth">
 <head>
@@ -110,7 +109,7 @@
             transform: translateY(0);
         }
 
-        /* Marquee Animations for Testimonials */
+        /* Marquee Animations */
         @keyframes marquee {
             0% { transform: translateX(0); }
             100% { transform: translateX(-50%); }
@@ -135,14 +134,28 @@
         .animate-marquee-reverse:hover {
             animation-play-state: paused;
         }
-        
-        /* Hide scrollbar for marquee container but allow touch scrolling on mobile if animation is paused */
         .no-scrollbar::-webkit-scrollbar {
             display: none;
         }
         .no-scrollbar {
             -ms-overflow-style: none;
             scrollbar-width: none;
+        }
+
+        /* Modal Custom Scrollbar */
+        .modal-content::-webkit-scrollbar {
+            width: 8px;
+        }
+        .modal-content::-webkit-scrollbar-track {
+            background: #081220; 
+            border-radius: 4px;
+        }
+        .modal-content::-webkit-scrollbar-thumb {
+            background: #2A303C; 
+            border-radius: 4px;
+        }
+        .modal-content::-webkit-scrollbar-thumb:hover {
+            background: #EAE847; 
         }
     </style>
 </head>
@@ -191,9 +204,6 @@
                 <img src="https://static.wixstatic.com/media/4c8086_c73b8cf83d33478196c8d0d41f4d0936~mv2.png/v1/fill/w_270,h_268,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Original%20auf%20Transparenz.png" alt="DÄMMEX Logo" class="w-40 h-40 md:w-56 md:h-56 mx-auto drop-shadow-2xl object-contain">
             </div>
             
-            <h1 class="text-5xl md:text-7xl font-bold tracking-widest mb-6">
-                <span class="text-white">DÄMM</span><span class="yellow-text">EX</span>
-            </h1>
             <h2 class="text-xl md:text-3xl font-light text-white mb-6">
                 Ihr Experte für zukunftssicheres Bauen
             </h2>
@@ -202,7 +212,7 @@
             </p>
 
             <a href="#kontakt" class="inline-block bg-[#EAE847] text-brand-dark font-bold py-4 px-8 rounded-full btn-glow uppercase tracking-wider text-sm transition-all">
-                Kostenlose Beratung anfordern
+                Jetzt Kontakt aufnehmen
             </a>
         </div>
         
@@ -377,9 +387,8 @@
         </div>
     </section>
 
-    <!-- Kundenstimmen / Testimonials (NEU) -->
+    <!-- Kundenstimmen -->
     <section id="kundenstimmen" class="py-24 relative overflow-hidden bg-gradient-to-b from-brand-dark via-[#111827] to-brand-dark border-y border-gray-800/50">
-        <!-- Abstract Element -->
         <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full h-96 bg-[#EAE847] opacity-[0.02] blur-[100px] pointer-events-none"></div>
 
         <div class="max-w-6xl mx-auto px-4 relative z-10">
@@ -390,12 +399,9 @@
             </div>
         </div>
 
-        <!-- Marquee Container 1 (Left to Right) -->
         <div class="w-full overflow-hidden no-scrollbar mb-8 reveal delay-100">
             <div class="animate-marquee">
-                <!-- Group 1 -->
                 <div class="flex">
-                    <!-- Card 1 -->
                     <div class="bg-brand-gray/30 backdrop-blur-sm border border-gray-700/50 p-8 rounded-xl w-80 md:w-96 mx-4 relative group hover:border-[#EAE847]/50 transition-colors">
                         <i class="fas fa-quote-right absolute top-6 right-6 text-4xl text-gray-700 opacity-30 group-hover:text-[#EAE847]/20 transition-colors"></i>
                         <div class="flex gap-1 mb-4 text-[#EAE847] text-sm">
@@ -407,7 +413,6 @@
                             <span class="text-xs text-gray-500 uppercase tracking-wider">Kunde & Partner</span>
                         </div>
                     </div>
-                    <!-- Card 2 -->
                     <div class="bg-brand-gray/30 backdrop-blur-sm border border-gray-700/50 p-8 rounded-xl w-80 md:w-96 mx-4 relative group hover:border-[#EAE847]/50 transition-colors">
                         <i class="fas fa-quote-right absolute top-6 right-6 text-4xl text-gray-700 opacity-30 group-hover:text-[#EAE847]/20 transition-colors"></i>
                         <div class="flex gap-1 mb-4 text-[#EAE847] text-sm">
@@ -419,7 +424,6 @@
                             <span class="text-xs text-gray-500 uppercase tracking-wider">Kunde & Partner</span>
                         </div>
                     </div>
-                    <!-- Card 3 -->
                     <div class="bg-brand-gray/30 backdrop-blur-sm border border-gray-700/50 p-8 rounded-xl w-80 md:w-96 mx-4 relative group hover:border-[#EAE847]/50 transition-colors">
                         <i class="fas fa-quote-right absolute top-6 right-6 text-4xl text-gray-700 opacity-30 group-hover:text-[#EAE847]/20 transition-colors"></i>
                         <div class="flex gap-1 mb-4 text-[#EAE847] text-sm">
@@ -431,7 +435,6 @@
                             <span class="text-xs text-gray-500 uppercase tracking-wider">Kunde & Partner</span>
                         </div>
                     </div>
-                    <!-- Card 4 -->
                     <div class="bg-brand-gray/30 backdrop-blur-sm border border-gray-700/50 p-8 rounded-xl w-80 md:w-96 mx-4 relative group hover:border-[#EAE847]/50 transition-colors">
                         <i class="fas fa-quote-right absolute top-6 right-6 text-4xl text-gray-700 opacity-30 group-hover:text-[#EAE847]/20 transition-colors"></i>
                         <div class="flex gap-1 mb-4 text-[#EAE847] text-sm">
@@ -444,7 +447,6 @@
                         </div>
                     </div>
                 </div>
-                <!-- Group 1 (Duplicate for infinite scroll) -->
                 <div class="flex" aria-hidden="true">
                     <div class="bg-brand-gray/30 backdrop-blur-sm border border-gray-700/50 p-8 rounded-xl w-80 md:w-96 mx-4 relative group hover:border-[#EAE847]/50 transition-colors">
                         <i class="fas fa-quote-right absolute top-6 right-6 text-4xl text-gray-700 opacity-30 group-hover:text-[#EAE847]/20 transition-colors"></i>
@@ -494,12 +496,9 @@
             </div>
         </div>
 
-        <!-- Marquee Container 2 (Right to Left) -->
         <div class="w-full overflow-hidden no-scrollbar reveal delay-200">
             <div class="animate-marquee-reverse">
-                <!-- Group 2 -->
                 <div class="flex">
-                    <!-- Card 5 -->
                     <div class="bg-brand-gray/30 backdrop-blur-sm border border-gray-700/50 p-8 rounded-xl w-80 md:w-96 mx-4 relative group hover:border-[#EAE847]/50 transition-colors">
                         <i class="fas fa-quote-right absolute top-6 right-6 text-4xl text-gray-700 opacity-30 group-hover:text-[#EAE847]/20 transition-colors"></i>
                         <div class="flex gap-1 mb-4 text-[#EAE847] text-sm">
@@ -511,7 +510,6 @@
                             <span class="text-xs text-gray-500 uppercase tracking-wider">Kunde & Partner</span>
                         </div>
                     </div>
-                    <!-- Card 6 -->
                     <div class="bg-brand-gray/30 backdrop-blur-sm border border-gray-700/50 p-8 rounded-xl w-80 md:w-96 mx-4 relative group hover:border-[#EAE847]/50 transition-colors">
                         <i class="fas fa-quote-right absolute top-6 right-6 text-4xl text-gray-700 opacity-30 group-hover:text-[#EAE847]/20 transition-colors"></i>
                         <div class="flex gap-1 mb-4 text-[#EAE847] text-sm">
@@ -523,7 +521,6 @@
                             <span class="text-xs text-gray-500 uppercase tracking-wider">Kunde & Partner</span>
                         </div>
                     </div>
-                    <!-- Card 7 -->
                     <div class="bg-brand-gray/30 backdrop-blur-sm border border-gray-700/50 p-8 rounded-xl w-80 md:w-96 mx-4 relative group hover:border-[#EAE847]/50 transition-colors">
                         <i class="fas fa-quote-right absolute top-6 right-6 text-4xl text-gray-700 opacity-30 group-hover:text-[#EAE847]/20 transition-colors"></i>
                         <div class="flex gap-1 mb-4 text-[#EAE847] text-sm">
@@ -535,7 +532,6 @@
                             <span class="text-xs text-gray-500 uppercase tracking-wider">Kunde & Partner</span>
                         </div>
                     </div>
-                    <!-- Card 8 -->
                     <div class="bg-brand-gray/30 backdrop-blur-sm border border-gray-700/50 p-8 rounded-xl w-80 md:w-96 mx-4 relative group hover:border-[#EAE847]/50 transition-colors">
                         <i class="fas fa-quote-right absolute top-6 right-6 text-4xl text-gray-700 opacity-30 group-hover:text-[#EAE847]/20 transition-colors"></i>
                         <div class="flex gap-1 mb-4 text-[#EAE847] text-sm">
@@ -548,7 +544,6 @@
                         </div>
                     </div>
                 </div>
-                <!-- Group 2 (Duplicate for infinite scroll) -->
                 <div class="flex" aria-hidden="true">
                     <div class="bg-brand-gray/30 backdrop-blur-sm border border-gray-700/50 p-8 rounded-xl w-80 md:w-96 mx-4 relative group hover:border-[#EAE847]/50 transition-colors">
                         <i class="fas fa-quote-right absolute top-6 right-6 text-4xl text-gray-700 opacity-30 group-hover:text-[#EAE847]/20 transition-colors"></i>
@@ -611,13 +606,10 @@
         </div>
 
         <div class="max-w-6xl mx-auto space-y-24">
-            <!-- Referenz 1 -->
             <div class="reveal flex flex-col lg:flex-row items-center gap-10">
                 <div class="lg:w-2/3 relative w-full h-[400px] md:h-[500px] bg-gray-800 rounded-lg overflow-hidden shadow-2xl group cursor-pointer">
-                    <!-- Hauptbild -->
                     <img src="https://static.wixstatic.com/media/4c8086_75a26d2b595341aeb3e9a69fb48c90ac~mv2.webp/v1/fill/w_522,h_330,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Cormagens_Aussen_III_141024.webp" alt="Referenz Cormagens Freiburg" class="absolute inset-0 w-full h-full object-cover grayscale mix-blend-luminosity group-hover:grayscale-0 group-hover:scale-105 transition duration-700">
                     
-                    <!-- Zweites, überlappendes Bild -->
                     <div class="absolute bottom-4 right-4 md:bottom-8 md:right-8 w-[45%] md:w-[35%] h-[55%] md:h-[60%] z-10 overflow-hidden rounded-lg border-4 border-brand-dark shadow-2xl group-hover:-translate-y-2 transition-transform duration-500">
                         <img src="https://static.wixstatic.com/media/4c8086_54792dd7f82349d99188e653ddd7d369~mv2.webp/v1/fill/w_238,h_314,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Cormagens_Gesamt_141024.webp" alt="Cormagens Detail" class="w-full h-full object-cover grayscale mix-blend-luminosity group-hover:grayscale-0 transition duration-700">
                     </div>
@@ -632,7 +624,6 @@
                 </div>
             </div>
 
-            <!-- Referenz 2 -->
             <div class="reveal flex flex-col lg:flex-row-reverse items-center gap-10">
                 <div class="lg:w-2/3 relative w-full h-[400px] md:h-[500px] bg-gray-800 rounded-lg overflow-hidden shadow-2xl group cursor-pointer">
                     <img src="https://static.wixstatic.com/media/4c8086_ed0c1347568444aa8311c16f12376cbc~mv2.jpeg/v1/fill/w_560,h_316,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/4c8086_ed0c1347568444aa8311c16f12376cbc~mv2.jpeg" alt="Erlenmatt Ost Bauetappe II" class="w-full h-full object-cover grayscale mix-blend-luminosity group-hover:grayscale-0 group-hover:scale-105 transition duration-700">
@@ -643,7 +634,7 @@
                 <div class="lg:w-1/3 text-center lg:text-right">
                     <h3 class="text-3xl text-white font-semibold mb-4">Erlenmatt Ost <br><span class="yellow-text font-light">Bauetappe II</span></h3>
                     <p class="text-gray-400 leading-relaxed mb-6">
-                        Bei diesem Großobjekt durften wir sämtliche Ausflockungsarbeiten im Giebelbereich ausführen.
+                        Bei diesem Grossprojekt durften wir sämtliche Ausflockungsarbeiten im Giebelbereich ausführen.
                     </p>
                     <div class="inline-block bg-brand-gray/50 border-l-4 border-[#EAE847] p-4 rounded-r text-left">
                         <span class="block text-2xl font-bold text-white mb-1">280 m³</span>
@@ -656,7 +647,6 @@
 
     <!-- Über uns -->
     <section id="ueber-uns" class="py-24 px-4 bg-brand-dark/80 relative overflow-hidden border-t border-gray-800/50">
-        <!-- Abstract Background Element -->
         <div class="absolute top-0 right-0 w-96 h-96 bg-[#EAE847] opacity-5 blur-[150px] rounded-full pointer-events-none"></div>
         
         <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16 relative z-10">
@@ -688,7 +678,6 @@
             <div class="md:w-1/2 flex justify-center reveal delay-200">
                 <div class="w-80 h-[450px] rounded-lg overflow-hidden border-4 border-gray-800 shadow-2xl relative bg-gray-700 group">
                     <img src="https://static.wixstatic.com/media/4c8086_9f0c34db783a4605b742599e045f4e8c~mv2.png/v1/fill/w_576,h_800,al_c,lg_1,q_90,enc_avif,quality_auto/4c8086_9f0c34db783a4605b742599e045f4e8c~mv2.png" alt="Geschäftsführer Lulzim Aliu" class="w-full h-full object-cover grayscale transition duration-500 group-hover:grayscale-0">
-                    <!-- Overlay Badge -->
                     <div class="absolute bottom-4 left-4 right-4 bg-brand-dark/90 backdrop-blur border border-gray-700 p-4 rounded text-center opacity-0 group-hover:opacity-100 transition duration-300">
                         <span class="text-sm font-semibold text-white tracking-widest uppercase">dämmex.ch</span>
                     </div>
@@ -719,7 +708,7 @@
                         </div>
                         <div class="pt-2">
                             <h5 class="text-white font-semibold mb-1">Standort</h5>
-                            <p class="text-gray-400">Papillonallee, 3172<br>Niederwangen</p>
+                            <p class="text-gray-400">Papillonallee 5a<br>3172 Niederwangen b. Bern</p>
                         </div>
                     </div>
                     
@@ -746,8 +735,6 @@
 
                 <!-- Kontakt Formular -->
                 <div class="bg-brand-gray/30 backdrop-blur-md p-8 md:p-10 rounded-lg border border-gray-700 shadow-2xl reveal delay-200 relative">
-                    
-                    <!-- Success Message (Hidden by default) -->
                     <div id="formSuccess" class="hidden absolute inset-0 bg-brand-dark/95 backdrop-blur-sm rounded-lg flex-col items-center justify-center text-center p-8 z-10 border border-[#EAE847]">
                         <i class="fa-regular fa-circle-check text-6xl text-[#EAE847] mb-4"></i>
                         <h3 class="text-2xl text-white font-bold mb-2">Vielen Dank!</h3>
@@ -763,7 +750,7 @@
                             </div>
                             <div>
                                 <label class="block text-gray-300 text-sm font-semibold mb-2 tracking-wide uppercase">Nachname</label>
-                                <input type="text" id="nachname" required class="input-field" placeholder="Mustermann">
+                                <input type="text" id="nachname" required class="input-field" placeholder="Muster">
                             </div>
                         </div>
                         <div>
@@ -799,9 +786,9 @@
             </div>
             
             <div class="flex gap-6 text-sm text-gray-500 font-medium">
-                <a href="#" class="hover:text-[#EAE847] transition-colors">AGB</a>
-                <a href="#" class="hover:text-[#EAE847] transition-colors">Impressum</a>
-                <a href="#" class="hover:text-[#EAE847] transition-colors">Datenschutz</a>
+                <a href="#" onclick="openModal('modal-agb'); return false;" class="hover:text-[#EAE847] transition-colors cursor-pointer">AGB</a>
+                <a href="#" onclick="openModal('modal-impressum'); return false;" class="hover:text-[#EAE847] transition-colors cursor-pointer">Impressum</a>
+                <a href="#" onclick="openModal('modal-datenschutz'); return false;" class="hover:text-[#EAE847] transition-colors cursor-pointer">Datenschutz</a>
             </div>
         </div>
     </footer>
@@ -810,6 +797,111 @@
     <button id="backToTop" class="fixed bottom-8 right-8 bg-[#EAE847] text-black w-12 h-12 rounded-full shadow-[0_0_15px_rgba(234,232,71,0.4)] flex items-center justify-center hover:bg-yellow-400 hover:scale-110 z-50 cursor-pointer">
         <i class="fas fa-arrow-up"></i>
     </button>
+
+    <!-- Modals Container (Popups) -->
+    <div id="modal-container" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+        <!-- Overlay Background -->
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-md" onclick="closeModals()"></div>
+        
+        <!-- AGB Modal -->
+        <div id="modal-agb" class="modal-content hidden relative bg-brand-dark border border-gray-700 rounded-lg shadow-2xl w-full max-w-4xl max-h-[80vh] overflow-y-auto z-10 p-8 md:p-12">
+            <button onclick="closeModals()" class="absolute top-4 right-6 text-gray-500 hover:text-[#EAE847] text-3xl transition-colors">&times;</button>
+            <h2 class="text-3xl md:text-4xl text-[#EAE847] mb-8 font-light border-b border-gray-800 pb-4">Allgemeine Geschäftsbedingungen (AGB)</h2>
+            <div class="space-y-6 text-gray-300 text-sm md:text-base leading-relaxed">
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-2">1. Geltungsbereich</h3>
+                    <p>Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Dienstleistungen, handwerklichen Ausführungen und Produktlieferungen, die von der Dämmex GmbH (nachfolgend "Unternehmerin" genannt) für ihre Kunden (nachfolgend "Kunde" genannt) erbracht werden. Abweichende Vereinbarungen bedürfen der schriftlichen Form.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-2">2. Angebot und Vertragsabschluss</h3>
+                    <p>Die Angebote der Unternehmerin sind freibleibend. Ein Vertrag kommt erst durch die schriftliche Auftragsbestätigung oder durch die tatsächliche Ausführung der Arbeiten zustande. Kostenvoranschläge sind, sofern nicht anders vereinbart, unverbindlich.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-2">3. Preise und Zahlungsbedingungen</h3>
+                    <p>Alle Preise verstehen sich in Schweizer Franken (CHF) exklusive der gesetzlichen Mehrwertsteuer, sofern nicht ausdrücklich anders ausgewiesen. Rechnungen sind, wenn nicht anders vereinbart, innert 30 Tagen netto nach Rechnungsstellung zur Zahlung fällig. Unberechtigte Abzüge werden nachbelastet.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-2">4. Ausführung der Arbeiten</h3>
+                    <p>Die Unternehmerin verpflichtet sich zu einer fachgerechten und sorgfältigen Ausführung nach den anerkannten Regeln der Technik (insbesondere geltende Brandschutz- und Isolationsnormen). Der Kunde hat sicherzustellen, dass die Baustelle zugänglich ist und notwendige Vorarbeiten (z.B. Strom- und Wasseranschluss) termingerecht zur Verfügung stehen.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-2">5. Gewährleistung und Haftung</h3>
+                    <p>Die Gewährleistungsfrist für ausgeführte Arbeiten richtet sich nach den Bestimmungen der SIA-Norm 118. Mängel sind der Unternehmerin umgehend, spätestens jedoch innert 7 Tagen nach Entdeckung, schriftlich zu melden. Die Haftung für leichte Fahrlässigkeit sowie für indirekte Schäden oder Folgeschäden wird, soweit gesetzlich zulässig, ausgeschlossen.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-2">6. Gerichtsstand und anwendbares Recht</h3>
+                    <p>Es gilt ausschliesslich Schweizer Recht. Ausschliesslicher Gerichtsstand für alle Streitigkeiten aus oder im Zusammenhang mit diesem Vertrag ist der Sitz der Dämmex GmbH (Köniz, Kanton Bern), sofern das Gesetz keine zwingenden Gerichtsstände vorsieht.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Impressum Modal -->
+        <div id="modal-impressum" class="modal-content hidden relative bg-brand-dark border border-gray-700 rounded-lg shadow-2xl w-full max-w-2xl max-h-[80vh] overflow-y-auto z-10 p-8 md:p-12">
+            <button onclick="closeModals()" class="absolute top-4 right-6 text-gray-500 hover:text-[#EAE847] text-3xl transition-colors">&times;</button>
+            <h2 class="text-3xl md:text-4xl text-[#EAE847] mb-8 font-light border-b border-gray-800 pb-4">Impressum</h2>
+            <div class="space-y-6 text-gray-300 text-base leading-relaxed">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-2 border-b border-gray-800/50 pb-4">
+                    <strong class="text-gray-400 uppercase tracking-wider text-sm">Firmenname:</strong>
+                    <div class="md:col-span-2 text-white font-medium">Dämmex GmbH</div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-2 border-b border-gray-800/50 pb-4">
+                    <strong class="text-gray-400 uppercase tracking-wider text-sm">c/o:</strong>
+                    <div class="md:col-span-2 text-white">Lulzim Aliu</div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-2 border-b border-gray-800/50 pb-4">
+                    <strong class="text-gray-400 uppercase tracking-wider text-sm">Adresse:</strong>
+                    <div class="md:col-span-2 text-white">Papillonallee 5a<br>3172 Niederwangen b. Bern</div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-2 border-b border-gray-800/50 pb-4">
+                    <strong class="text-gray-400 uppercase tracking-wider text-sm">Rechtsform:</strong>
+                    <div class="md:col-span-2 text-white">Gesellschaft mit beschränkter Haftung</div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-2 border-b border-gray-800/50 pb-4">
+                    <strong class="text-gray-400 uppercase tracking-wider text-sm">Sitz:</strong>
+                    <div class="md:col-span-2 text-white">Köniz</div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-2 border-b border-gray-800/50 pb-4">
+                    <strong class="text-gray-400 uppercase tracking-wider text-sm">Status:</strong>
+                    <div class="md:col-span-2 text-[#EAE847]">aktiv</div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-2 border-b border-gray-800/50 pb-4">
+                    <strong class="text-gray-400 uppercase tracking-wider text-sm">UID:</strong>
+                    <div class="md:col-span-2 text-white">CHE-203.687.463</div>
+                </div>
+                
+                <div class="mt-8">
+                    <h3 class="text-xl text-[#EAE847] font-light mb-4">Kontakt</h3>
+                    <p class="text-white">Telefon: <a href="tel:+41791238994" class="hover:text-[#EAE847] transition-colors">+41 79 123 89 94</a></p>
+                    <p class="text-white">E-Mail: <a href="mailto:Daemmex@gmx.ch" class="hover:text-[#EAE847] transition-colors">Daemmex@gmx.ch</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Datenschutz Modal -->
+        <div id="modal-datenschutz" class="modal-content hidden relative bg-brand-dark border border-gray-700 rounded-lg shadow-2xl w-full max-w-4xl max-h-[80vh] overflow-y-auto z-10 p-8 md:p-12">
+            <button onclick="closeModals()" class="absolute top-4 right-6 text-gray-500 hover:text-[#EAE847] text-3xl transition-colors">&times;</button>
+            <h2 class="text-3xl md:text-4xl text-[#EAE847] mb-8 font-light border-b border-gray-800 pb-4">Datenschutzerklärung</h2>
+            <div class="space-y-6 text-gray-300 text-sm md:text-base leading-relaxed">
+                <p>Der Schutz Ihrer Privatsphäre ist uns ein wichtiges Anliegen. Bitte beachten Sie die folgenden Punkte unserer Datenschutzerklärung (DSE) gemäss dem Schweizer Datenschutzgesetz (DSG).</p>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-2">1. Erhebung und Verarbeitung persönlicher Daten</h3>
+                    <p>Wenn Sie unsere Webseite besuchen oder über das Kontaktformular mit uns in Verbindung treten, erheben wir persönliche Daten (wie Vorname, Name, E-Mail-Adresse und Telefonnummer), die Sie uns freiwillig zur Verfügung stellen. Diese Daten werden ausschliesslich zur Bearbeitung Ihrer Anfrage sowie für allfällige Anschlussfragen gespeichert.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-2">2. Weitergabe von Daten</h3>
+                    <p>Ihre Daten werden vertraulich behandelt und nicht an Dritte verkauft oder unberechtigt weitergegeben, es sei denn, dies ist zur Vertragserfüllung zwingend notwendig oder wir sind gesetzlich dazu verpflichtet.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-2">3. Datensicherheit</h3>
+                    <p>Wir setzen technische und organisatorische Sicherheitsmassnahmen ein, um Ihre durch uns verwalteten Daten gegen Manipulationen, Verlust, Zerstörung und gegen den Zugriff unberechtigter Personen zu schützen.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-2">4. Ihre Rechte</h3>
+                    <p>Sie haben jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger sowie den Zweck der Datenverarbeitung. Ebenso haben Sie ein Recht auf Berichtigung, Sperrung oder Löschung dieser Daten. Kontaktieren Sie uns hierzu einfach unter den im Impressum angegebenen Kontaktdaten.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script>
         // Set current year in footer
@@ -924,13 +1016,43 @@
             successMsg.classList.add('hidden');
             successMsg.classList.remove('flex');
         }
+
+        // Modal Logic (Popups)
+        const modalContainer = document.getElementById('modal-container');
+        const modals = ['modal-agb', 'modal-impressum', 'modal-datenschutz'];
+
+        function openModal(id) {
+            // Zeige Container
+            modalContainer.classList.remove('hidden');
+            modalContainer.classList.add('flex');
+            
+            // Verstecke alle Modals
+            modals.forEach(modalId => {
+                document.getElementById(modalId).classList.add('hidden');
+            });
+            
+            // Zeige nur das geklickte
+            document.getElementById(id).classList.remove('hidden');
+            
+            // Hintergrund-Scrollen deaktivieren
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModals() {
+            modalContainer.classList.add('hidden');
+            modalContainer.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // Escape Key zum Schliessen
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape" && !modalContainer.classList.contains('hidden')) {
+                closeModals();
+            }
+        });
     </script>
 </body>
 </html>
 
 
 
-
-
-
-```
